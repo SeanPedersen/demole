@@ -20,7 +20,11 @@ pnpm run dev       # http://localhost:5173 (HMR)
 pnpm run build     # outputs to build/
 pnpm run preview   # serve build/ locally
 pnpm run check     # svelte-check type check
+pnpm run deploy    # build + push to lortz.pages.dev via wrangler
 ```
+
+`deploy` uses `pnpm dlx wrangler@latest pages deploy build --project-name=lortz`.
+Wrangler is fetched on demand, so no local install is needed — but you must be logged in once (`pnpm dlx wrangler@latest login`).
 
 To serve the production build with any static server, e.g.:
 
